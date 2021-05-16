@@ -1,0 +1,1 @@
+&copy;OpenVarsity LLC.
